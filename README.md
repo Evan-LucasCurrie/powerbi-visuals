@@ -6,6 +6,7 @@ Custom visuals for Power BI.
 | --- | --- | --- |
 | Entity Relationship Graph | [Download v1.3.5](./Entity%20Relationship%20Graph%20v1.3.5.pbiviz) | Directed relationships between entities. Matching links in both directions share one line with two arrowheads. |
 | Country Flow Map | [Download v1.2.0](./Country%20Flow%20Map%20v1.2.0.pbiviz) | Country bubbles and directional routes using coordinates supplied by your report. |
+| Powerslop Sankey | [Download v1.0.2](./Powerslop%20Sankey%20v1.0.2.pbiviz) | Weighted parent-to-child flows with optional gradient ribbons. All settings are in the Power BI Format pane. |
 
 Download the `.pbiviz` file and choose **Import a visual from a file** in Power BI Desktop.
 
@@ -14,7 +15,7 @@ if you want source code please leave a PR
 <details>
 <summary>Third-party notices and licenses</summary>
 
-Both visuals bundle Apache ECharts. The map uses Natural Earth boundaries via world-atlas.
+The visuals bundle Apache ECharts. The map uses Natural Earth boundaries via world-atlas.
 
 ### Apache-ECharts-LICENSE
 
