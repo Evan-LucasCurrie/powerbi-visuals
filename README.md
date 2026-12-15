@@ -7,7 +7,7 @@ Custom visuals for Power BI.
 | Entity Relationship Graph | [Download v1.3.5](./Entity%20Relationship%20Graph%20v1.3.5.pbiviz) | Directed relationships between entities. Matching links in both directions share one line with two arrowheads. |
 | Country Flow Map | [Download v1.2.0](./Country%20Flow%20Map%20v1.2.0.pbiviz) | Country bubbles and directional routes using coordinates supplied by your report. |
 | Powerslop Sankey | [Download v1.0.2](./Powerslop%20Sankey%20v1.0.2.pbiviz) | Weighted parent-to-child flows with optional gradient ribbons. All settings are in the Power BI Format pane. |
-| Peer Analysis | [Download v1.0.3](./Peer%20Analysis%20v1.0.3.pbiviz) | Compare peers by instrument with a report Period slicer, multiple collapsible parent levels, and detailed hover cards. |
+| Peer Analysis | [Download v1.0.4](./Peer%20Analysis%20v1.0.4.pbiviz) | Compare filtered peers by instrument with nested parent levels. Click an instrument to see peer names and values at configurable lower and upper percentile cutoffs. |
 
 Download the `.pbiviz` file and choose **Import a visual from a file** in Power BI Desktop.
 
