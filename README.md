@@ -6,7 +6,7 @@ Custom visuals for Power BI.
 | --- | --- | --- |
 | Entity Relationship Graph | [Download v1.3.5](./Entity%20Relationship%20Graph%20v1.3.5.pbiviz) | Directed relationships between entities. Matching links in both directions share one line with two arrowheads. |
 | Country Flow Map | [Download v1.2.1](./Country%20Flow%20Map%20v1.2.1.pbiviz) | Country bubbles and directional routes using coordinates supplied by your report. |
-| Powerslop Sankey | [Download v1.0.2](./Powerslop%20Sankey%20v1.0.2.pbiviz) | Weighted parent-to-child flows with optional gradient ribbons. All settings are in the Power BI Format pane. |
+| Sankey | [Download v1.0.2](./Powerslop%20Sankey%20v1.0.2.pbiviz) | Weighted parent-to-child flows with optional gradient ribbons. All settings are in the Power BI Format pane. |
 | Peer Analysis | [Download v1.0.5](./Peer%20Analysis%20v1.0.5.pbiviz) | Compare filtered peers by instrument with nested parent levels. Click an instrument to see peer names and values at configurable lower and upper percentile cutoffs. Supports optional instrument sort order. |
 | Peer Distributions | [Download v1.2.5](./Peer%20Distributions%20v1.2.5.pbiviz) | Search strategies, compare peer groups, and review outliers. Bind Entity with either numeric Metrics fields or Instrument + Value. |
 
@@ -26,7 +26,7 @@ These previews show the packaged visuals running with synthetic sample data in a
 
 ![World map with proportional country bubbles and directional routes](./screenshots/country-flow-map.webp)
 
-### Powerslop Sankey
+### Sankey
 
 ![Sankey with gradient ribbons from sales channels to shipping outcomes](./screenshots/sankey.webp)
 
