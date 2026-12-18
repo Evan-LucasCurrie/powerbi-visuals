@@ -8,7 +8,7 @@ Custom visuals for Power BI.
 | Country Flow Map | [Download v1.2.0](./Country%20Flow%20Map%20v1.2.0.pbiviz) | Country bubbles and directional routes using coordinates supplied by your report. |
 | Powerslop Sankey | [Download v1.0.2](./Powerslop%20Sankey%20v1.0.2.pbiviz) | Weighted parent-to-child flows with optional gradient ribbons. All settings are in the Power BI Format pane. |
 | Peer Analysis | [Download v1.0.5](./Peer%20Analysis%20v1.0.5.pbiviz) | Compare filtered peers by instrument with nested parent levels. Click an instrument to see peer names and values at configurable lower and upper percentile cutoffs. Supports optional instrument sort order. |
-| Peer Distributions | [Download v1.2.2](./Peer%20Distributions%20v1.2.2.pbiviz) | Search strategies, compare peer groups, and review outliers. Bind Entity with either numeric Metrics fields or Instrument + Value. |
+| Peer Distributions | [Download v1.2.4](./Peer%20Distributions%20v1.2.4.pbiviz) | Search strategies, compare peer groups, and review outliers. Bind Entity with either numeric Metrics fields or Instrument + Value. |
 
 Download the `.pbiviz` file and choose **Import a visual from a file** in Power BI Desktop.
 
@@ -36,7 +36,7 @@ These previews show the packaged visuals running with synthetic sample data in a
 
 ### Peer Distributions
 
-![Peer distributions with the standalone searchable Strategy picker open](./screenshots/peer-distributions.webp)
+![Peer distributions showing flagged dots while retaining full-cohort benchmarks](./screenshots/peer-distributions.webp)
 
 <details>
 <summary>Third-party notices and licenses</summary>
